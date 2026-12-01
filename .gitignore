@@ -1,0 +1,5 @@
+makefun-keypair.json
+wallet.json
+out/
+.tmp/
+node_modules/
